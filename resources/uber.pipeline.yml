@@ -1,0 +1,13 @@
+resources:
+  pipelines:
+    uber_pipeline:
+      name: uber_pipeline
+      catalog: ${var.catalog}
+      schema: bronze
+      serverless: true
+      root_path: ../src
+      libraries:
+        - glob:
+            include: ../src/pipeline/**
+      configuration:
+        catalog: ${var.catalog}

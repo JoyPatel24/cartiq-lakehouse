@@ -1,0 +1,14 @@
+resources:
+  jobs:
+    uber_job:
+      name: uber_job
+      tasks:
+        - task_key: setup
+          notebook_task:
+            notebook_path: ../src/notebooks/setup.py
+            base_parameters:
+              catalog: ${var.catalog}
+        - task_key: run_pipeline
+          depends_on: [{task_key: setup}]
+          pipeline_task:
+            pipeline_id: ${resources.pipelines.uber_pipeline.id}

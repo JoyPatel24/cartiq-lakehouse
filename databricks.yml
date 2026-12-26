@@ -1,0 +1,17 @@
+bundle:
+  name: uber
+
+include:
+  - resources/*.yml
+
+variables:
+  catalog:
+    description: Unity Catalog name
+    default: uber
+
+targets:
+  dev:
+    mode: development
+    default: true
+    workspace:
+      host: https://dbc-67378cec-7940.cloud.databricks.com
