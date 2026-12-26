@@ -1,4 +1,4 @@
-# 🛒 cartiq Lakehouse
+# 🛒 CartIQ Lakehouse
 
 An end-to-end retail sales pipeline on Databricks: raw files go in, a sales dashboard comes out.
 
