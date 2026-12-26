@@ -59,6 +59,3 @@ Total revenue, total orders, revenue by category and by year, and the top 10 pro
 ## ✅ What was tested
 - **New data:** the second products file added 10 new products.
 - **History:** after a test price change on 3 products, both old and new prices were kept.
-
-## 🙏 Data source
-[Databricks-EndToEnd-Project](https://github.com/anshlambagit/Databricks-EndToEnd-Project) by Ansh Lamba
