@@ -2,7 +2,7 @@
 dbutils.widgets.text("catalog", "uber")
 catalog = dbutils.widgets.get("catalog")
 
-for schema in ["landing", "bronze"]:
+for schema in ["landing", "bronze", "silver", "gold"]:
     spark.sql(f"CREATE SCHEMA IF NOT EXISTS {catalog}.{schema}")
 
 spark.sql(f"CREATE VOLUME IF NOT EXISTS {catalog}.landing.retail")
