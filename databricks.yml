@@ -8,7 +8,9 @@ variables:
   catalog:
     description: Unity Catalog name
     default: uber
-
+sync:
+  exclude:
+    - files/**
 targets:
   dev:
     mode: development
