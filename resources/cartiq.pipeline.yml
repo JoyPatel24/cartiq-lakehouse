@@ -1,7 +1,7 @@
 resources:
   pipelines:
-    uber_pipeline:
-      name: uber_pipeline
+    cartiq_pipeline:
+      name: cartiq_pipeline
       catalog: ${var.catalog}
       schema: bronze
       serverless: true

@@ -1,5 +1,5 @@
 bundle:
-  name: uber
+  name: cartiq
 
 include:
   - resources/*.yml
@@ -7,7 +7,7 @@ include:
 variables:
   catalog:
     description: Unity Catalog name
-    default: uber
+    default: cartiq
 sync:
   exclude:
     - files/**

@@ -1,5 +1,5 @@
 # Databricks notebook source
-dbutils.widgets.text("catalog", "uber")
+dbutils.widgets.text("catalog", "cartiq")
 catalog = dbutils.widgets.get("catalog")
 
 for schema in ["landing", "bronze", "silver", "gold"]:

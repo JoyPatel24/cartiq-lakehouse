@@ -1,8 +1,8 @@
-# 🚖 Uber Lakehouse
+# 🛒 cartiq Lakehouse
 
 An end-to-end retail sales pipeline on Databricks: raw files go in, a sales dashboard comes out.
 
-> "Uber" is only the project's code name. The data is retail sales, not ride data.
+> "cartiq" is only the project's code name. The data is retail sales, not ride data.
 
 ![Dashboard](docs/dashboard.png)
 
@@ -27,7 +27,7 @@ flowchart LR
 
 ## 🚀 Quick start
 
-**You need:** the Databricks CLI and a Unity Catalog named `uber`.
+**You need:** the Databricks CLI and a Unity Catalog named `cartiq`.
 
 1. Put your workspace URL in `databricks.yml`, then log in:
    ```
@@ -36,12 +36,12 @@ flowchart LR
 2. Deploy, then run once to create the schemas and volume:
    ```
    databricks bundle deploy -t dev
-   databricks bundle run uber_job -t dev
+   databricks bundle run cartiq_job -t dev
    ```
-3. Upload the data files to `/Volumes/uber/landing/retail/` in the `orders`, `customers`, `products` and `regions` folders.
+3. Upload the data files to `/Volumes/cartiq/landing/retail/` in the `orders`, `customers`, `products` and `regions` folders.
 4. Run the job again:
    ```
-   databricks bundle run uber_job -t dev
+   databricks bundle run cartiq_job -t dev
    ```
 
 ## 📁 Project structure
